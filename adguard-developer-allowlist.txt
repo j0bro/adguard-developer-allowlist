@@ -1,19 +1,19 @@
-# --------------------------------------------------
-# JetBrains IDEs / Plugins
-# --------------------------------------------------
+##################################################
+# JETBRAINS CORE (allow)
+##################################################
+
 @@||jetbrains.com^
 @@||*.jetbrains.com^
 @@||plugins.jetbrains.com^
 @@||download.jetbrains.com^
-@@||resources.jetbrains.com^
-@@||account.jetbrains.com^
-@@||data.services.jetbrains.com^
 @@||cache-redirector.jetbrains.com^
+@@||resources.jetbrains.com^
 @@||*.jetbrains.space^
 
-# --------------------------------------------------
-# Gradle / Maven / Kotlin ecosystem
-# --------------------------------------------------
+##################################################
+# GRADLE / KOTLIN ECOSYSTEM (allow)
+##################################################
+
 @@||services.gradle.org^
 @@||downloads.gradle.org^
 @@||plugins.gradle.org^
@@ -21,30 +21,29 @@
 @@||repo1.maven.org^
 @@||maven.google.com^
 @@||maven.pkg.jetbrains.space^
-@@||dl.google.com^
 
-# --------------------------------------------------
-# Android development
-# --------------------------------------------------
-@@||android.googleapis.com^
+##################################################
+# ANDROID TOOLCHAIN (allow)
+##################################################
+
 @@||developer.android.com^
+@@||dl.google.com^
 @@||*.googleapis.com^
 @@||*.gstatic.com^
-@@||dl.google.com^
 
-# --------------------------------------------------
-# Apple / iOS development
-# --------------------------------------------------
+##################################################
+# APPLE / IOS TOOLCHAIN (allow)
+##################################################
+
 @@||developer.apple.com^
 @@||*.developer.apple.com^
 @@||appstoreconnect.apple.com^
-@@||*.apple.com^
-@@||*.mzstatic.com^
 @@||cdn.cocoapods.org^
 
-# --------------------------------------------------
-# GitHub ecosystem
-# --------------------------------------------------
+##################################################
+# GITHUB ECOSYSTEM (allow)
+##################################################
+
 @@||github.com^
 @@||api.github.com^
 @@||raw.githubusercontent.com^
@@ -52,35 +51,45 @@
 @@||codeload.github.com^
 @@||pkg.github.com^
 @@||ghcr.io^
-@@||githubusercontent.com^
 
-# --------------------------------------------------
-# Docker / container registries
-# --------------------------------------------------
+##################################################
+# DOCKER / CONTAINERS (allow)
+##################################################
+
 @@||docker.io^
 @@||registry-1.docker.io^
 @@||auth.docker.io^
-@@||hub.docker.com^
 @@||production.cloudflare.docker.com^
-@@||ghcr.io^
-@@||gcr.io^
-@@||*.gcr.io^
-@@||*.pkg.dev^
+@@||hub.docker.com^
 @@||quay.io^
+@@||gcr.io^
+@@||*.pkg.dev^
 
-# --------------------------------------------------
-# Cloud providers
-# --------------------------------------------------
-@@||amazonaws.com^
-@@||*.amazonaws.com^
-@@||cloudflare.com^
-@@||*.cloudflare.com^
-@@||digitaloceanspaces.com^
-@@||*.digitaloceanspaces.com^
+##################################################
+# PROGRAMMING ECOSYSTEMS
+##################################################
 
-# --------------------------------------------------
-# AI APIs and model hosting
-# --------------------------------------------------
+# python
+@@||pypi.org^
+@@||files.pythonhosted.org^
+
+# rust
+@@||crates.io^
+@@||static.crates.io^
+
+# golang
+@@||go.dev^
+@@||proxy.golang.org^
+
+# node
+@@||registry.npmjs.org^
+@@||npmjs.com^
+@@||yarnpkg.com^
+
+##################################################
+# AI DEVELOPMENT SERVICES (optional allow)
+##################################################
+
 @@||openai.com^
 @@||api.openai.com^
 @@||anthropic.com^
@@ -88,44 +97,40 @@
 @@||cohere.ai^
 @@||api.cohere.ai^
 @@||huggingface.co^
-@@||hf.co^
 @@||cdn-lfs.huggingface.co^
 
-# --------------------------------------------------
-# Node / JavaScript package ecosystem
-# --------------------------------------------------
-@@||registry.npmjs.org^
-@@||npmjs.com^
-@@||yarnpkg.com^
-@@||*.yarnpkg.com^
+##################################################
+# TIME / CERTIFICATES
+##################################################
 
-# --------------------------------------------------
-# Git + artifact CDNs
-# --------------------------------------------------
-@@||git-scm.com^
-@@||sourceforge.net^
-@@||*.cloudfront.net^
-
-# --------------------------------------------------
-# Container build tools
-# --------------------------------------------------
-@@||buildkit.docker.com^
-
-# --------------------------------------------------
-# Time sync (SSL and build tools depend on this)
-# --------------------------------------------------
 @@||pool.ntp.org^
 @@||time.google.com^
 @@||time.apple.com^
 
-# --------------------------------------------------
-# Misc developer tooling
-# --------------------------------------------------
-@@||fastlane.tools^
-@@||rubygems.org^
-@@||pypi.org^
-@@||files.pythonhosted.org^
-@@||crates.io^
-@@||static.crates.io^
-@@||go.dev^
-@@||proxy.golang.org^
+##################################################
+# TELEMETRY / ANALYTICS BLOCK
+##################################################
+
+||data.services.jetbrains.com^
+||analytics.jetbrains.com^
+||stats.jetbrains.com^
+||usage.jetbrains.com^
+||segment.io^
+||api.segment.io^
+||cdn.segment.com^
+||googletagmanager.com^
+||google-analytics.com^
+||analytics.google.com^
+||stats.g.doubleclick.net^
+||sentry.io^
+||browser.sentry-cdn.com^
+||mixpanel.com^
+||api.mixpanel.com^
+||amplitude.com^
+||api.amplitude.com^
+||newrelic.com^
+||bam.nr-data.net^
+||datadoghq.com^
+||telemetry.microsoft.com^
+||vortex.data.microsoft.com^
+|mobile.events.data.microsoft.com^
